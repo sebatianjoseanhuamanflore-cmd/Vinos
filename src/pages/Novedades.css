@@ -1,0 +1,143 @@
+.novedades-hero {
+  height: 400px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: var(--color-white);
+  z-index: 1;
+}
+
+.hero-overlay h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+  font-family: var(--font-primary);
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  color: var(--color-light);
+}
+
+.novedades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.novedad-card {
+  background: var(--color-white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.novedad-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.novedad-image {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  background: var(--color-light);
+}
+
+.novedad-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.novedad-card:hover .novedad-image img {
+  transform: scale(1.1);
+}
+
+.novedad-content {
+  padding: 2rem;
+}
+
+.novedad-meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.novedad-fecha {
+  color: var(--color-text-light);
+}
+
+.novedad-categoria {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.novedad-titulo {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-dark);
+  font-family: var(--font-primary);
+}
+
+.novedad-descripcion {
+  color: var(--color-text);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.novedad-contenido {
+  color: var(--color-text);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.novedad-link {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: var(--transition);
+}
+
+.novedad-link:hover {
+  color: var(--color-dark);
+}
+
+.no-novedades {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--color-text-light);
+}
+
+.no-novedades p {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .novedades-hero {
+    height: 300px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .novedades-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,157 @@
+.catalogo-hero {
+  height: 400px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: var(--color-white);
+  z-index: 1;
+}
+
+.hero-overlay h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+  font-family: var(--font-primary);
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  color: var(--color-light);
+}
+
+.catalogo-intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro-text {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: var(--color-text);
+  margin-bottom: 2rem;
+}
+
+.btn-download {
+  font-size: 1.1rem;
+  padding: 15px 40px;
+}
+
+.vinos-section {
+  background-color: var(--color-light);
+}
+
+.vinos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.vino-card {
+  background: var(--color-white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.vino-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.vino-image {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  background: var(--color-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vino-image img {
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: var(--transition);
+}
+
+.vino-card:hover .vino-image img {
+  transform: scale(1.05);
+}
+
+.vino-content {
+  padding: 1.5rem;
+}
+
+.vino-content h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+  font-family: var(--font-primary);
+}
+
+.vino-bodega {
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: 0.5rem;
+}
+
+.vino-pais {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.vino-descripcion {
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.vino-ano {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.cta-section {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark) 100%);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: var(--color-light);
+}
+
+@media (max-width: 768px) {
+  .catalogo-hero {
+    height: 300px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .vinos-grid {
+    grid-template-columns: 1fr;
+  }
+}

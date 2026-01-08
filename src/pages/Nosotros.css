@@ -1,0 +1,139 @@
+.nosotros-hero {
+  height: 400px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: var(--color-white);
+  z-index: 1;
+}
+
+.hero-overlay h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+  font-family: var(--font-primary);
+}
+
+.hero-overlay p {
+  font-size: 1.3rem;
+  color: var(--color-light);
+}
+
+.content-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+.content-text {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.content-image {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.content-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.text-content {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--color-text);
+  text-align: justify;
+}
+
+.filosofia-section {
+  background-color: var(--color-light);
+}
+
+.filosofia-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.filosofia-text {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  color: var(--color-text);
+  font-style: italic;
+}
+
+.valores-section {
+  background-color: var(--color-white);
+}
+
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.valor-card {
+  background: var(--color-white);
+  padding: 2.5rem 2rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.valor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.valor-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--color-secondary);
+}
+
+.valor-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+.valor-card p {
+  color: var(--color-text-light);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .nosotros-hero {
+    height: 300px;
+  }
+
+  .hero-overlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1.1rem;
+  }
+
+  .valores-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .text-content {
+    text-align: left;
+  }
+}
